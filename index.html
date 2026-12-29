@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b46">
+  <title>Advance International Academy | Learning Resources</title>
+  <style>
+    :root {
+      --navy: #102b46;
+      --teal: #159f9a;
+      --gold: #f2bd55;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px;
+      display: grid;
+      place-items: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--white);
+      background: linear-gradient(145deg, #102b46 0%, #173d5d 65%, #0c7778 130%);
+    }
+    main {
+      width: min(900px, 100%);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: .01em;
+    }
+    .subtitle {
+      margin: 0 0 38px;
+      color: #d7e8ef;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+    }
+    .resources {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .resource-button {
+      min-height: 190px;
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      border: 3px solid transparent;
+      border-radius: 22px;
+      background: var(--white);
+      color: var(--navy);
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(0,0,0,.18);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .resource-button:hover,
+    .resource-button:focus-visible {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 16px 34px rgba(0,0,0,.24);
+      outline: none;
+    }
+    .grade {
+      color: var(--teal);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+    .topic {
+      font-size: clamp(1.25rem, 2.6vw, 1.8rem);
+      font-weight: 750;
+      line-height: 1.25;
+    }
+    .open {
+      margin-top: 3px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    @media (max-width: 600px) {
+      body { padding: 20px 16px; }
+      .subtitle { margin-bottom: 26px; }
+      .resources { grid-template-columns: 1fr; gap: 16px; }
+      .resource-button { min-height: 155px; padding: 22px 18px; }
+    }
+    @media (min-width: 1000px) {
+      .resource-button { min-height: 230px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Advance International Academy</h1>
+    <p class="subtitle">Mathematics Learning Resources</p>
+
+    <section class="resources" aria-label="Select a learning resource">
+      <a class="resource-button" href="grade7_proportional_game.html">
+        <span class="grade">GRADE 7</span>
+        <span class="topic">Proportional Relationships</span>
+        <span class="open">Open Resource&nbsp; →</span>
+      </a>
+
+      <a class="resource-button" href="grade10_transformations_game.html">
+        <span class="grade">GRADE 10</span>
+        <span class="topic">Geometric Transformations</span>
+        <span class="open">Open Resource&nbsp; →</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
